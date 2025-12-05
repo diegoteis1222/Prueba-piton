@@ -1,4 +1,4 @@
-from src.main import suma, resta
+from src.main import suma, resta, upper, lower
 
 def test_suma():
     from src.main import suma
@@ -9,5 +9,7 @@ def test_resta():
     assert resta(5, 2) == 3
     
 def test_upper():
-    from src.main import upper
     assert upper("hello") == "HELLO"
+    
+def test_lower():
+    assert lower("WORLD") == "world"
