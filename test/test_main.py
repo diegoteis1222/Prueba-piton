@@ -7,3 +7,7 @@ def test_suma():
 def test_resta():
     from src.main import resta
     assert resta(5, 2) == 3
+    
+def test_upper():
+    from src.main import upper
+    assert upper("hello") == "HELLO"
